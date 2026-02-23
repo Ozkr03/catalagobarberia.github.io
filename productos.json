@@ -1,0 +1,55 @@
+[
+    {
+      "nombre": "Pomade Basic",
+      "precio": 200,
+      "descripcion": "Beneficio (B) Fórmula base agua. Diseñada para estilizar, modelar y dar flexibilidad al peinado, manteniendo una excelente fijación con terminado casual Ventaja\n(V) Fórmula esencial para tu estilo cotidiano con distintivos como fijación fuerte, aspecto natural y fragancia exclusiva para el hombre Característica\n(C) Sin residuos blancos ni grasos, avoreciendo la definición de tu estilo ",
+      "imagen": "img/pomadebasic.jpeg"
+    },
+    {
+      "nombre": "Pomade Wax Bergamota",
+      "precio": 200,
+      "descripcion": "Pomade de peinado Media fijación / Aspecto Natural / Aroma Cítrico Beneficio (B) Logras un estilizado ideal de alta fijación con aspecto semi matte Ventaja (V) Su base es aquosa por lo que no deja textura pesada ni grasosa. Característica (C) Agradable aroma Cítrico con extracto de Bergamota que ayuda al fortalecimiento de tu cabello. ",
+      "imagen": "img/bergamota.jpeg"
+    },
+    {
+      "nombre": "Cera Negra",
+      "precio": 200,
+      "descripcion": "Difuminador de canas / Intensifica la barba / Firmeza media para Cabello & Barba Beneficio (B) Su uso en la barba brinda la apariencia de una barba más poblada facilitando su delineado. Ventaja (V) Tiene el acabado estético de un brillo natural, además de que disimula las canas cubriéndolas o bien dándoles un tono gris oscuro. Característica (C) Formulada a partir de pigmentos naturales para intensificar el color negro.",
+      "imagen": "img/ceranegra.jpeg"
+    },
+    {
+        "nombre": "Shampoo Zero Caspa",
+        "precio": 285,
+        "descripcion": "Beneficio (B) Brinda una limpieza profunda altamente efectiva en el control y tratamiento de la caspa. Ventaja (V) Tratamiento que erradica los tres factores que propician la caspa, el exceso de grasa, disminución de sensibilidad y control microbiano. Característica (C) Fórmula adaptada con Climbazole que es uno de los activos más reconocidos en Dermatología para controlar y eliminar el microbio (malassezia) causantes de este padecimiento. Recomendación: Se recomienda el uso diario hasta controlar la caspa y posteriormente su uso de 2 a 3 veces por semana para mantenimiento. *Cuando se trata de una caspa grasa se sugiere alternar TóK® Zero Caspa y TóK® Control Grasa para lograr mejores resultados.",
+        "imagen": "img/shampocaspa.jpeg"
+      },
+      {
+          "nombre": "After Shave Dark",
+          "precio": 190,
+          "descripcion": "Es un tónico refrescante para después del afeitado, diseñado para calmar y revitalizar la piel masculina tras el rasurado. Su fórmula ayuda a reducir la irritación causada por la cuchilla y deja una sensación fresca y agradable. Beneficios destacados: ✅ Calma irritaciones ✅ Desinfecta la piel ✅ Suaviza e hidrata ✅ Fragancia con duración aproximada de hasta 2 horas",
+          "imagen": "img/aftershavedark.jpeg"
+        },
+        {
+            "nombre": "Cera Mate",
+            "precio": 200,
+            "descripcion": "PASTA MOLDEADORA Beneficio (B) Proporciona una fijación fuerte, flexible y duradera que mantiene tu peinado en su lugar todo el día. Con acabado opaco, ideal para look natural sin brillo, perfecto para estilos desenfadados. Ventaja (V) Funciona en diversos tipos de cabello. Mantiene el cabello con un aspecto fresco y limpio, sin sensación grasosa. Añáde volumen y textura. Si aplicas un poco de humedad al cabello reactiva su efecto. Característica (C) Formulada con ingredientes naturales que protegen el cabello, no apelmaza, permite un look manejable. Posee una fragancia suave y agradable. 120g",
+            "imagen": "img/ceramate.png"
+          },
+        {
+            "nombre": "Cool Care",
+            "precio": 245,
+            "descripcion": "Para enfriar, limpiar, lubricar, desinfectar y prevenir el óxido en maquinas de corte y detallado Andis. Este producto se fabrica en los Estados Unidos Tiene una boquilla de alta presión que expulsa rápidamente el pelo de los dientes de la cuchilla",
+            "imagen": "img/coolcare.jpeg"
+          },
+      {
+          "nombre": "After Shave Dark",
+          "precio": 190,
+          "descripcion": "Es un tónico refrescante para después del afeitado, diseñado para calmar y revitalizar la piel masculina tras el rasurado. Su fórmula ayuda a reducir la irritación causada por la cuchilla y deja una sensación fresca y agradable. Beneficios destacados: ✅ Calma irritaciones ✅ Desinfecta la piel ✅ Suaviza e hidrata ✅ Fragancia con duración aproximada de hasta 2 horas",
+          "imagen": "img/aftershavedark.jpeg"
+        }
+    
+    
+  
+
+  ]
+  
